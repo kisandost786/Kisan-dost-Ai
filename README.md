@@ -1,2 +1,2 @@
 # Kisan-dost-Ai
-Ai app that helps farmers detect crop diseases from a leaf photo 
+Ai app that helps farmers detect crop README.mddiseases from a leaf photo 
